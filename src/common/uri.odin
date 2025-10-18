@@ -56,7 +56,7 @@ create_uri :: proc(path: string, allocator: mem.Allocator) -> Uri {
 		strings.write_string(&builder, "file://")
 	}
 
-	strings.write_string(&builder, encode_percent(path_forward, context.temp_allocator))
+	strings.write_string(&builder, path_forward)
 
 	uri: Uri
 

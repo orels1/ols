@@ -24,7 +24,7 @@ add_diagnostics :: proc(type: DiagnosticType, uri: string, diagnostic: Diagnosti
 	uri := uri
 
 	when ODIN_OS == .Windows {
-		uri = strings.to_lower(uri, context.temp_allocator)
+		//uri = strings.to_lower(uri, context.temp_allocator)
 	}
 
 	diagnostic_array := &diagnostic_type[uri]
@@ -53,7 +53,7 @@ remove_diagnostics :: proc(type: DiagnosticType, uri: string) {
 	uri := uri
 
 	when ODIN_OS == .Windows {
-		uri = strings.to_lower(uri, context.temp_allocator)
+		// uri = strings.to_lower(uri, context.temp_allocator)
 	}
 
 	diagnostic_array := &diagnostic_type[uri]
